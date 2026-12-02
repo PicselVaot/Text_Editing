@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Projet archivé, repris dans [Pratik](https://github.com/PicselVaot/Pratik)** (`pip install Pratik`).
+> Couleurs, surlignage et styles de texte → module `pratik.text`.
+
+---
+
 # <p id="title">Text Editing</p>
 
 Set of variables and functions for text editing.
