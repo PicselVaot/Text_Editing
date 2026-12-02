@@ -1,6 +1,6 @@
 > [!WARNING]
-> **Projet archivé, repris dans [Pratik](https://github.com/PicselVaot/Pratik)** (`pip install Pratik`).
-> Couleurs, surlignage et styles de texte → module `pratik.text`.
+> **Archived project, continued in [Pratik](https://github.com/PicselVaot/Pratik)** (`pip install Pratik`).
+> Text colors, highlights and styles → `pratik.text` module.
 
 ---
 
