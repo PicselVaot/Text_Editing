@@ -8,7 +8,7 @@
 
 Set of variables and functions for text editing.
 
-Python library by LassaInora.
+Python library by Picsel.
 
 --------
 ## Summary
@@ -29,9 +29,9 @@ Python library by LassaInora.
 
 ## <p id="links">Links</p>
 
-- [Personal GitHub](https://github.com/LassaInora)
-- [GitHub project](https://github.com/LassaInora/LassaLib)
-- [Website project](https://lassainora.fr/projet/librairies/lassalib)
+- [Personal GitHub](https://github.com/PicselVaot)
+- [GitHub project](https://github.com/PicselVaot/LassaLib)
+- [Website](https://picselvaot.fr)
 
 ## <p id="contact">Contacts</p>
 
